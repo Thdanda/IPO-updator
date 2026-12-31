@@ -1,0 +1,2369 @@
+{
+ "updated": "2026-12-31T19:25+05:30",
+ "sources": {
+  "NSE": "ok",
+  "BSE": "failed"
+ },
+ "ipos": [
+  {
+   "name": "Transline Technologies Limited",
+   "board": "Mainboard",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "listed": null,
+   "price": "252\u2013265",
+   "exchange": "NSE",
+   "status": "closed"
+  },
+  {
+   "name": "Shriram Food Industry Limited",
+   "board": "Mainboard",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "listed": null,
+   "price": "52\u201357",
+   "exchange": "NSE",
+   "status": "closed"
+  },
+  {
+   "name": "Oswal Cables Limited",
+   "board": "Mainboard",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "listed": null,
+   "price": "100\u2013106",
+   "exchange": "NSE",
+   "status": "closed"
+  },
+  {
+   "name": "Conceptia Technologies Limited",
+   "board": "SME",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "listed": null,
+   "price": "77\u201381",
+   "exchange": "NSE",
+   "status": "closed"
+  },
+  {
+   "name": "Krishna Buildspace Limited",
+   "board": "Mainboard",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "listed": "2026-12-30",
+   "price": "129\u2013136",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Supreet Chemicals Limited",
+   "board": "Mainboard",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "listed": "2026-12-30",
+   "price": "134\u2013142",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Sagar Defence Engineering Limited",
+   "board": "Mainboard",
+   "open": "2026-12-22",
+   "close": "2026-12-24",
+   "listed": "2026-12-30",
+   "price": "93\u201398",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Eco Fuel Systems (India) Limited",
+   "board": "SME",
+   "open": "2026-12-21",
+   "close": "2026-12-23",
+   "listed": "2026-12-29",
+   "price": "102\u2013108",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Anjali Labtech Limited",
+   "board": "Mainboard",
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "listed": "2026-12-28",
+   "price": "512\u2013539",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "NDR InvIT Trust",
+   "board": "INVIT",
+   "open": "2026-12-18",
+   "close": "2026-12-22",
+   "listed": "2026-12-30",
+   "price": "144\u2013145",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Ujin Pharma Limited",
+   "board": "Mainboard",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "listed": "2026-12-24",
+   "price": "145\u2013153",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "APPL Containers Limited",
+   "board": "Mainboard",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "listed": "2026-12-24",
+   "price": "774\u2013819",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Carlsberg India Limited",
+   "board": "Mainboard",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "listed": "2026-12-24",
+   "price": "404\u2013425",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Hotel Polo Towers Limited",
+   "board": "Mainboard",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "listed": "2026-12-24",
+   "price": "255\u2013268",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Harit Industries Limited",
+   "board": "SME",
+   "open": "2026-12-17",
+   "close": "2026-12-21",
+   "listed": "2026-12-24",
+   "price": "114\u2013120",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Sillverton Industries Limited",
+   "board": "Mainboard",
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "listed": "2026-12-23",
+   "price": "68\u201372",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Svatantra Microfin Limited",
+   "board": "Mainboard",
+   "open": "2026-12-16",
+   "close": "2026-12-18",
+   "listed": "2026-12-23",
+   "price": "104\u2013110",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Alps Digital Devices Limited",
+   "board": "SME",
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "listed": "2026-12-22",
+   "price": "112\u2013118",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Dasra Healthcare Limited",
+   "board": "SME",
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "listed": "2026-12-22",
+   "price": "184\u2013194",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Oravel Stays Limited",
+   "board": "Mainboard",
+   "open": "2026-12-11",
+   "close": "2026-12-15",
+   "listed": "2026-12-18",
+   "price": "12\u201313",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Atomberg Technologies Limited",
+   "board": "Mainboard",
+   "open": "2026-12-11",
+   "close": "2026-12-15",
+   "listed": "2026-12-18",
+   "price": "120\u2013127",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Social Worth Technologies Limited",
+   "board": "Mainboard",
+   "open": "2026-12-10",
+   "close": "2026-12-14",
+   "listed": "2026-12-17",
+   "price": "170\u2013179",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Lalbaba Engineering Limited",
+   "board": "Mainboard",
+   "open": "2026-12-10",
+   "close": "2026-12-14",
+   "listed": "2026-12-17",
+   "price": "400\u2013422",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Adani Enterprises Limited",
+   "board": "DEBT",
+   "open": "2026-12-09",
+   "close": "2026-12-11",
+   "listed": "2026-12-16",
+   "price": "1000",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Veritas Finance Limited",
+   "board": "Mainboard",
+   "open": "2026-12-09",
+   "close": "2026-12-11",
+   "listed": "2026-12-16",
+   "price": "333\u2013351",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "InCred Holdings Limited",
+   "board": "Mainboard",
+   "open": "2026-12-09",
+   "close": "2026-12-11",
+   "listed": "2026-12-16",
+   "price": "123\u2013130",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Aditya Creative Ornaments Limited",
+   "board": "SME",
+   "open": "2026-12-09",
+   "close": "2026-12-11",
+   "listed": "2026-12-16",
+   "price": "101\u2013106",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Milestone Gears Limited",
+   "board": "Mainboard",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "listed": "2026-12-15",
+   "price": "211\u2013222",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Mehta Hitech Industries Limited",
+   "board": "Mainboard",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "listed": "2026-12-15",
+   "price": "225\u2013240",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Gujarat Victory Forgings Limited",
+   "board": "Mainboard",
+   "open": "2026-12-07",
+   "close": "2026-12-09",
+   "listed": "2026-12-14",
+   "price": "142\u2013152",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Yogiraj Powertech Limited",
+   "board": "SME",
+   "open": "2026-12-07",
+   "close": "2026-12-09",
+   "listed": "2026-12-14",
+   "price": "81",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Shreyas Fabtech Limited",
+   "board": "SME",
+   "open": "2026-12-07",
+   "close": "2026-12-09",
+   "listed": "2026-12-14",
+   "price": "66\u201370",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Integris Medtech Limited",
+   "board": "Mainboard",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "listed": "2026-12-11",
+   "price": "450\u2013473",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Travelstack Tech Limited",
+   "board": "Mainboard",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "listed": "2026-12-11",
+   "price": "166\u2013175",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "TMC Transformers (India) Limited",
+   "board": "Mainboard",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "listed": "2026-12-11",
+   "price": "611\u2013642",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Shree Balajee Tapes and Packaging Limited",
+   "board": "SME",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "listed": "2026-12-11",
+   "price": "114",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Encube Ethicals Limited",
+   "board": "Mainboard",
+   "open": "2026-12-03",
+   "close": "2026-12-07",
+   "listed": "2026-12-10",
+   "price": "625\u2013657",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Swara Baby Products Limited",
+   "board": "Mainboard",
+   "open": "2026-12-02",
+   "close": "2026-12-04",
+   "listed": "2026-12-09",
+   "price": "105\u2013111",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Monomark Engineering (India) Limited",
+   "board": "Mainboard",
+   "open": "2026-12-02",
+   "close": "2026-12-04",
+   "listed": "2026-12-09",
+   "price": "60\u201365",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Matangi Rubber Limited",
+   "board": "Mainboard",
+   "open": "2026-12-01",
+   "close": "2026-12-03",
+   "listed": "2026-12-08",
+   "price": "163\u2013172",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "A J Packaging Limited",
+   "board": "SME",
+   "open": "2026-12-01",
+   "close": "2026-12-03",
+   "listed": "2026-12-08",
+   "price": "175\u2013180",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Airpro Technology India Limited",
+   "board": "SME",
+   "open": "2026-11-27",
+   "close": "2026-12-01",
+   "listed": "2026-12-04",
+   "price": "99",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Foodlink F&B Holdings (India) Limited",
+   "board": "Mainboard",
+   "open": "2026-11-26",
+   "close": "2026-11-30",
+   "listed": "2026-12-03",
+   "price": "181\u2013191",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Shree Siddhivinayak Greentech Industries Limited",
+   "board": "SME",
+   "open": "2026-11-25",
+   "close": "2026-11-27",
+   "listed": "2026-12-02",
+   "price": "130\u2013142",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Mahanadi Coalfields Limited",
+   "board": "Mainboard",
+   "open": "2026-11-19",
+   "close": "2026-11-23",
+   "listed": "2026-11-27",
+   "price": "129\u2013136",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Watrana Rentals Limited",
+   "board": "SME",
+   "open": "2026-11-19",
+   "close": "2026-11-23",
+   "listed": "2026-11-27",
+   "price": "232\u2013245",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Crystal Crop Protection Limited",
+   "board": "Mainboard",
+   "open": "2026-11-18",
+   "close": "2026-11-20",
+   "listed": "2026-11-26",
+   "price": "259\u2013272",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Vedant Poly Fabs Limited",
+   "board": "SME",
+   "open": "2026-11-02",
+   "close": "2026-11-04",
+   "listed": "2026-11-09",
+   "price": "88\u201394",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Maxwell Engineering Solutions Limited",
+   "board": "SME",
+   "open": "2026-10-30",
+   "close": "2026-11-03",
+   "listed": "2026-11-06",
+   "price": "150\u2013158",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "HGS (India) Limited",
+   "board": "SME",
+   "open": "2026-10-30",
+   "close": "2026-11-03",
+   "listed": "2026-11-06",
+   "price": "114\u2013120",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Bombay Coated and Special Steels Limited",
+   "board": "Mainboard",
+   "open": "2026-10-29",
+   "close": "2026-11-02",
+   "listed": "2026-11-05",
+   "price": "78\u201382",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "M. K. Sons Fine Jewels Limited",
+   "board": "Mainboard",
+   "open": "2026-10-28",
+   "close": "2026-10-30",
+   "listed": "2026-11-04",
+   "price": "153\u2013162",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "SFC Environmental Technologies Limited",
+   "board": "Mainboard",
+   "open": "2026-10-27",
+   "close": "2026-10-29",
+   "listed": "2026-11-03",
+   "price": "313\u2013330",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "BLS Polymers Limited",
+   "board": "Mainboard",
+   "open": "2026-10-27",
+   "close": "2026-10-29",
+   "listed": "2026-11-03",
+   "price": "142\u2013150",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "EAAA India Alternatives Limited",
+   "board": "Mainboard",
+   "open": "2026-10-26",
+   "close": "2026-10-28",
+   "listed": "2026-11-02",
+   "price": "1585\u20131665",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Jio Platforms Limited",
+   "board": "Mainboard",
+   "open": "2026-10-21",
+   "close": "2026-10-23",
+   "listed": "2026-10-28",
+   "price": "1065\u20131119",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Paras Healthcare Limited",
+   "board": "Mainboard",
+   "open": "2026-10-21",
+   "close": "2026-10-23",
+   "listed": "2026-10-28",
+   "price": "660\u2013693",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Zetwerk Manufacturing Businesses Limited",
+   "board": "Mainboard",
+   "open": "2026-10-15",
+   "close": "2026-10-19",
+   "listed": "2026-10-23",
+   "price": "143\u2013151",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Bonfiglioli Transmissions Limited",
+   "board": "Mainboard",
+   "open": "2026-10-15",
+   "close": "2026-10-19",
+   "listed": "2026-10-23",
+   "price": "558\u2013586",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Sahajanand Medical Technologies Limited",
+   "board": "Mainboard",
+   "open": "2026-10-15",
+   "close": "2026-10-19",
+   "listed": "2026-10-23",
+   "price": "327\u2013344",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Tonbo Imaging India Limited",
+   "board": "Mainboard",
+   "open": "2026-10-15",
+   "close": "2026-10-19",
+   "listed": "2026-10-23",
+   "price": "665\u2013700",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Fusion CX Limited",
+   "board": "Mainboard",
+   "open": "2026-10-14",
+   "close": "2026-10-16",
+   "listed": "2026-10-22",
+   "price": "275\u2013289",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Ravita Engineering Services Limited",
+   "board": "SME",
+   "open": "2026-10-14",
+   "close": "2026-10-16",
+   "listed": "2026-10-22",
+   "price": "105\u2013112",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "HD Fire Protect Limited",
+   "board": "Mainboard",
+   "open": "2026-10-13",
+   "close": "2026-10-15",
+   "listed": "2026-10-21",
+   "price": "258\u2013271",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Vaibhav Vyapaar Limited",
+   "board": "SME",
+   "open": "2026-10-13",
+   "close": "2026-10-15",
+   "listed": "2026-10-21",
+   "price": "51\u201354",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "SMC Global Securities Limited",
+   "board": "DEBT",
+   "open": "2026-10-05",
+   "close": "2026-10-09",
+   "listed": null,
+   "price": "1000",
+   "exchange": "NSE",
+   "status": "closed"
+  },
+  {
+   "name": "R.K. Fashion Accessories Limited",
+   "board": "SME",
+   "open": "2026-10-05",
+   "close": "2026-10-07",
+   "listed": "2026-10-12",
+   "price": "77\u201382",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Nityas Gems and Jewellery Limited",
+   "board": "Mainboard",
+   "open": "2026-09-30",
+   "close": "2026-10-05",
+   "listed": "2026-10-08",
+   "price": "70\u201375",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Vishal Nirmiti Limited",
+   "board": "Mainboard",
+   "open": "2026-09-30",
+   "close": "2026-10-05",
+   "listed": "2026-10-08",
+   "price": "208\u2013220",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Eventions Limited",
+   "board": "SME",
+   "open": "2026-09-30",
+   "close": "2026-10-05",
+   "listed": "2026-10-08",
+   "price": "112\u2013118",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Papadmalji Agro Foods Limited",
+   "board": "SME",
+   "open": "2026-09-29",
+   "close": "2026-10-01",
+   "listed": "2026-10-07",
+   "price": "69\u201372",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Shah Investor's Home Limited",
+   "board": "Mainboard",
+   "open": "2026-09-28",
+   "close": "2026-09-30",
+   "listed": "2026-10-06",
+   "price": "159\u2013167",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Srit India Limited",
+   "board": "Mainboard",
+   "open": "2026-09-28",
+   "close": "2026-09-30",
+   "listed": "2026-10-06",
+   "price": "123\u2013130",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "German Green Steel and Power Limited",
+   "board": "Mainboard",
+   "open": "2026-09-25",
+   "close": "2026-09-29",
+   "listed": "2026-10-05",
+   "price": "132\u2013139",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Runwal Enterprises Limited",
+   "board": "Mainboard",
+   "open": "2026-09-25",
+   "close": "2026-09-29",
+   "listed": "2026-10-05",
+   "price": "290\u2013302",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Orient Cables (India) Limited",
+   "board": "Mainboard",
+   "open": "2026-09-25",
+   "close": "2026-09-29",
+   "listed": "2026-10-05",
+   "price": "258\u2013272",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "AceVector Limited",
+   "board": "Mainboard",
+   "open": "2026-09-25",
+   "close": "2026-09-29",
+   "listed": "2026-10-05",
+   "price": "30\u201332",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Himalayan Solar Limited",
+   "board": "SME",
+   "open": "2026-09-25",
+   "close": "2026-09-29",
+   "listed": "2026-10-05",
+   "price": "98\u2013103",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Bench Mark Infotech Services Limited",
+   "board": "SME",
+   "open": "2026-09-25",
+   "close": "2026-09-29",
+   "listed": "2026-10-05",
+   "price": "104\u2013110",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "A-One Steels India Limited",
+   "board": "Mainboard",
+   "open": "2026-09-24",
+   "close": "2026-09-28",
+   "listed": "2026-10-01",
+   "price": "385\u2013405",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Moneyview Limited",
+   "board": "Mainboard",
+   "open": "2026-09-24",
+   "close": "2026-09-28",
+   "listed": "2026-10-01",
+   "price": "32\u201334",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Green Asia Impex Limited",
+   "board": "SME",
+   "open": "2026-09-24",
+   "close": "2026-10-01",
+   "listed": "2026-10-07",
+   "price": "84\u201389",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Adroit Industries (India) Limited",
+   "board": "Mainboard",
+   "open": "2026-09-23",
+   "close": "2026-09-25",
+   "listed": "2026-09-30",
+   "price": "126\u2013134",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Elevate Campuses Limited",
+   "board": "Mainboard",
+   "open": "2026-09-23",
+   "close": "2026-09-25",
+   "listed": "2026-09-30",
+   "price": "343\u2013362",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "ArMee Infotech Limited",
+   "board": "Mainboard",
+   "open": "2026-09-23",
+   "close": "2026-09-25",
+   "listed": "2026-09-30",
+   "price": "350\u2013375",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Swastika Infra Limited",
+   "board": "Mainboard",
+   "open": "2026-09-23",
+   "close": "2026-09-25",
+   "listed": "2026-09-30",
+   "price": "175\u2013185",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Coreintegra Consulting Services Limited",
+   "board": "SME",
+   "open": "2026-09-23",
+   "close": "2026-09-25",
+   "listed": "2026-09-30",
+   "price": "74\u201378",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Pooja Logistics Limited",
+   "board": "SME",
+   "open": "2026-09-23",
+   "close": "2026-09-25",
+   "listed": "2026-09-30",
+   "price": "109\u2013115",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Varmora Granito Limited",
+   "board": "Mainboard",
+   "open": "2026-09-22",
+   "close": "2026-09-24",
+   "listed": "2026-09-29",
+   "price": "140\u2013148",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Axiom Gas Engineering Limited",
+   "board": "SME",
+   "open": "2026-09-18",
+   "close": "2026-09-22",
+   "listed": "2026-09-25",
+   "price": "51\u201354",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Sonaselection India Limited",
+   "board": "Mainboard",
+   "open": "2026-09-17",
+   "close": "2026-09-21",
+   "listed": "2026-09-24",
+   "price": "94\u201399",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "National Stock Exchange of India Limited",
+   "board": "Mainboard",
+   "open": "2026-09-17",
+   "close": "2026-09-21",
+   "listed": null,
+   "price": "1700\u20131785",
+   "exchange": "NSE",
+   "status": "closed"
+  },
+  {
+   "name": "SpectraA Technology Solutions Limited",
+   "board": "SME",
+   "open": "2026-09-17",
+   "close": "2026-09-21",
+   "listed": "2026-09-24",
+   "price": "112\u2013118",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Kheria Autocomp Limited",
+   "board": "SME",
+   "open": "2026-09-17",
+   "close": "2026-09-21",
+   "listed": "2026-09-24",
+   "price": "96\u2013101",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Jindal Supreme (India) Limited",
+   "board": "Mainboard",
+   "open": "2026-09-16",
+   "close": "2026-09-18",
+   "listed": "2026-09-23",
+   "price": "88\u201393",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Hero Motors Limited",
+   "board": "Mainboard",
+   "open": "2026-09-16",
+   "close": "2026-09-18",
+   "listed": "2026-09-23",
+   "price": "79\u201384",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "SS Retail Limited",
+   "board": "Mainboard",
+   "open": "2026-09-16",
+   "close": "2026-09-18",
+   "listed": "2026-09-23",
+   "price": "403\u2013424",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Manika Plastech Limited",
+   "board": "Mainboard",
+   "open": "2026-09-11",
+   "close": "2026-09-16",
+   "listed": "2026-09-21",
+   "price": "40\u201343",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Veegaland Developers Limited",
+   "board": "Mainboard",
+   "open": "2026-09-10",
+   "close": "2026-09-15",
+   "listed": "2026-09-18",
+   "price": "130\u2013140",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Rentomojo Limited",
+   "board": "Mainboard",
+   "open": "2026-09-09",
+   "close": "2026-09-11",
+   "listed": "2026-09-17",
+   "price": "384\u2013404",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Steamhouse India Limited",
+   "board": "Mainboard",
+   "open": "2026-09-09",
+   "close": "2026-09-11",
+   "listed": "2026-09-17",
+   "price": "77\u201381",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "LCC Projects Limited",
+   "board": "Mainboard",
+   "open": "2026-09-09",
+   "close": "2026-09-11",
+   "listed": "2026-09-17",
+   "price": "139\u2013146",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Karamtara Engineering Limited",
+   "board": "Mainboard",
+   "open": "2026-09-09",
+   "close": "2026-09-11",
+   "listed": "2026-09-17",
+   "price": "241\u2013254",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Asset Reconstruction Company (India) Limited",
+   "board": "Mainboard",
+   "open": "2026-09-09",
+   "close": "2026-09-11",
+   "listed": "2026-09-17",
+   "price": "132\u2013139",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Manipal Payment and Identity Solutions Limited",
+   "board": "Mainboard",
+   "open": "2026-09-09",
+   "close": "2026-09-11",
+   "listed": "2026-09-17",
+   "price": "322\u2013339",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Vinod Texworld Limited",
+   "board": "SME",
+   "open": "2026-09-09",
+   "close": "2026-09-11",
+   "listed": "2026-09-17",
+   "price": "94",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Glass Wall Systems (India) Limited",
+   "board": "Mainboard",
+   "open": "2026-09-08",
+   "close": "2026-09-10",
+   "listed": "2026-09-16",
+   "price": "172\u2013182",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Kanohar Electricals Limited",
+   "board": "Mainboard",
+   "open": "2026-09-08",
+   "close": "2026-09-10",
+   "listed": "2026-09-16",
+   "price": "601\u2013632",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Prasol Chemicals Limited",
+   "board": "Mainboard",
+   "open": "2026-09-08",
+   "close": "2026-09-10",
+   "listed": "2026-09-16",
+   "price": "643\u2013676",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Pranav Constructions Limited",
+   "board": "Mainboard",
+   "open": "2026-09-07",
+   "close": "2026-09-09",
+   "listed": "2026-09-15",
+   "price": "118\u2013124",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Qualiance International Limited",
+   "board": "SME",
+   "open": "2026-09-04",
+   "close": "2026-09-08",
+   "listed": "2026-09-11",
+   "price": "120\u2013127",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Deepa Jewellers Limited",
+   "board": "Mainboard",
+   "open": "2026-09-01",
+   "close": "2026-09-03",
+   "listed": "2026-09-08",
+   "price": "168\u2013177",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Rays of Belief Limited- For Profit Social Enterprise (FPSE)",
+   "board": "Mainboard",
+   "open": "2026-09-01",
+   "close": "2026-09-03",
+   "listed": null,
+   "price": "227\u2013239",
+   "exchange": "NSE",
+   "status": "closed"
+  },
+  {
+   "name": "Purple Style Labs Limited",
+   "board": "Mainboard",
+   "open": "2026-08-31",
+   "close": "2026-09-02",
+   "listed": "2026-09-07",
+   "price": "546\u2013575",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Shanti Inorganics Limited",
+   "board": "SME",
+   "open": "2026-08-31",
+   "close": "2026-09-02",
+   "listed": "2026-09-07",
+   "price": "79\u201383",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Ashutosh Fibre Limited",
+   "board": "SME",
+   "open": "2026-08-31",
+   "close": "2026-09-02",
+   "listed": "2026-09-07",
+   "price": "87\u201392",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Priority Jewels Limited",
+   "board": "Mainboard",
+   "open": "2026-08-28",
+   "close": "2026-09-01",
+   "listed": "2026-09-04",
+   "price": "190\u2013200",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "ESDS Software Solution Limited",
+   "board": "Mainboard",
+   "open": "2026-08-28",
+   "close": "2026-09-01",
+   "listed": "2026-09-04",
+   "price": "408\u2013429",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Lumino Industries Limited",
+   "board": "Mainboard",
+   "open": "2026-08-27",
+   "close": "2026-08-31",
+   "listed": "2026-09-03",
+   "price": "78\u201382",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Annu Projects Limited",
+   "board": "Mainboard",
+   "open": "2026-08-25",
+   "close": "2026-08-28",
+   "listed": "2026-09-02",
+   "price": "94\u201399",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Sumax Engineering Limited",
+   "board": "SME",
+   "open": "2026-08-25",
+   "close": "2026-08-28",
+   "listed": "2026-09-02",
+   "price": "95\u2013101",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Skyways Air Services Limited",
+   "board": "Mainboard",
+   "open": "2026-08-24",
+   "close": "2026-08-27",
+   "listed": "2026-09-01",
+   "price": "131\u2013138",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Hy-Tech Engineers Limited",
+   "board": "Mainboard",
+   "open": "2026-08-24",
+   "close": "2026-08-27",
+   "listed": "2026-09-01",
+   "price": "50\u201353",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Symbiotec Pharmalab Limited",
+   "board": "Mainboard",
+   "open": "2026-08-24",
+   "close": "2026-08-27",
+   "listed": "2026-09-01",
+   "price": "938\u2013988",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "ABH Healthcare Limited",
+   "board": "SME",
+   "open": "2026-08-24",
+   "close": "2026-08-27",
+   "listed": "2026-09-01",
+   "price": "96\u2013102",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Madhur Knit Crafts Limited",
+   "board": "SME",
+   "open": "2026-08-24",
+   "close": "2026-08-27",
+   "listed": "2026-09-01",
+   "price": "95\u2013100",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Augmont Enterprises Limited",
+   "board": "Mainboard",
+   "open": "2026-08-21",
+   "close": "2026-08-25",
+   "listed": "2026-08-31",
+   "price": "750\u2013788",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Tempsens Instruments (India) Limited",
+   "board": "Mainboard",
+   "open": "2026-08-20",
+   "close": "2026-08-24",
+   "listed": "2026-08-28",
+   "price": "285\u2013300",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Gaja Alternative Asset Management Limited",
+   "board": "Mainboard",
+   "open": "2026-08-19",
+   "close": "2026-08-21",
+   "listed": "2026-08-26",
+   "price": "152\u2013160",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Shankesh Jewellers Limited",
+   "board": "Mainboard",
+   "open": "2026-08-18",
+   "close": "2026-08-20",
+   "listed": "2026-08-25",
+   "price": "88\u201393",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Sunshine Pictures Limited",
+   "board": "Mainboard",
+   "open": "2026-08-18",
+   "close": "2026-08-20",
+   "listed": "2026-08-25",
+   "price": "342\u2013360",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Horizon Industrial Parks Limited",
+   "board": "Mainboard",
+   "open": "2026-08-17",
+   "close": "2026-08-19",
+   "listed": "2026-08-24",
+   "price": "57\u201360",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Lalithaa Jewellery Mart Limited",
+   "board": "Mainboard",
+   "open": "2026-08-17",
+   "close": "2026-08-19",
+   "listed": "2026-08-24",
+   "price": "190\u2013201",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Skytech Infinite Platform Limited",
+   "board": "SME",
+   "open": "2026-08-14",
+   "close": "2026-08-18",
+   "listed": "2026-08-21",
+   "price": "73\u201377",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Credent Connect N Care Limited",
+   "board": "SME",
+   "open": "2026-08-13",
+   "close": "2026-08-17",
+   "listed": "2026-08-20",
+   "price": "179\u2013189",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Behari Lal Engineering Limited",
+   "board": "Mainboard",
+   "open": "2026-08-12",
+   "close": "2026-08-14",
+   "listed": "2026-08-19",
+   "price": "271\u2013285",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Shiprocket Limited",
+   "board": "Mainboard",
+   "open": "2026-08-12",
+   "close": "2026-08-14",
+   "listed": "2026-08-19",
+   "price": "92\u201397",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Pramodini Medicare Limited",
+   "board": "SME",
+   "open": "2026-08-12",
+   "close": "2026-08-14",
+   "listed": "2026-08-19",
+   "price": "110\u2013118",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Milky Mist Dairy Food Limited",
+   "board": "Mainboard",
+   "open": "2026-08-11",
+   "close": "2026-08-13",
+   "listed": "2026-08-18",
+   "price": "133\u2013140",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Fascinate Textiles Limited",
+   "board": "SME",
+   "open": "2026-08-11",
+   "close": "2026-08-19",
+   "listed": "2026-08-24",
+   "price": "142\u2013151",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Molbio Diagnostics Limited",
+   "board": "Mainboard",
+   "open": "2026-08-10",
+   "close": "2026-08-12",
+   "listed": "2026-08-17",
+   "price": "768\u2013807",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Dhoot Transmission Limited",
+   "board": "Mainboard",
+   "open": "2026-08-10",
+   "close": "2026-08-12",
+   "listed": "2026-08-17",
+   "price": "829\u2013871",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Leap India Limited",
+   "board": "Mainboard",
+   "open": "2026-08-07",
+   "close": "2026-08-11",
+   "listed": "2026-08-14",
+   "price": "151\u2013159",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Technocraft Ventures Limited",
+   "board": "Mainboard",
+   "open": "2026-08-07",
+   "close": "2026-08-11",
+   "listed": "2026-08-14",
+   "price": "200\u2013212",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Optimystix Entertainment India Limited",
+   "board": "SME",
+   "open": "2026-08-07",
+   "close": "2026-08-11",
+   "listed": "2026-08-14",
+   "price": "166\u2013175",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Ardee Industries Limited",
+   "board": "Mainboard",
+   "open": "2026-08-05",
+   "close": "2026-08-07",
+   "listed": "2026-08-12",
+   "price": "50\u201353",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Anawil Wire and Engineering Limited",
+   "board": "SME",
+   "open": "2026-08-03",
+   "close": "2026-08-05",
+   "listed": "2026-08-10",
+   "price": "257\u2013270",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Juniper Green Energy Limited",
+   "board": "Mainboard",
+   "open": "2026-07-30",
+   "close": "2026-08-03",
+   "listed": "2026-08-06",
+   "price": "214\u2013225",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "MV Electrosystems Limited",
+   "board": "Mainboard",
+   "open": "2026-07-30",
+   "close": "2026-08-03",
+   "listed": "2026-08-06",
+   "price": "400\u2013425",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Manipal Health Enterprises Limited",
+   "board": "Mainboard",
+   "open": "2026-07-29",
+   "close": "2026-07-31",
+   "listed": "2026-08-05",
+   "price": "560\u2013590",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Propshop Events and Exhibitions Limited",
+   "board": "SME",
+   "open": "2026-07-27",
+   "close": "2026-07-29",
+   "listed": "2026-08-03",
+   "price": "65\u201369",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "INDO-MIM Limited",
+   "board": "Mainboard",
+   "open": "2026-07-23",
+   "close": "2026-07-27",
+   "listed": "2026-07-30",
+   "price": "461\u2013485",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Xtranet Technologies Limited",
+   "board": "Mainboard",
+   "open": "2026-07-23",
+   "close": "2026-07-27",
+   "listed": "2026-07-30",
+   "price": "120\u2013127",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Lohia Corp Limited",
+   "board": "Mainboard",
+   "open": "2026-07-23",
+   "close": "2026-07-27",
+   "listed": "2026-07-30",
+   "price": "404\u2013425",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Cube Highways Trust",
+   "board": "INVIT",
+   "open": "2026-07-22",
+   "close": "2026-07-24",
+   "listed": "2026-07-31",
+   "price": "151\u2013152",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Metalic Technoforge Limited",
+   "board": "SME",
+   "open": "2026-07-21",
+   "close": "2026-07-23",
+   "listed": "2026-07-28",
+   "price": "72\u201377",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Caliber Mining and Logistics Limited",
+   "board": "Mainboard",
+   "open": "2026-07-17",
+   "close": "2026-07-21",
+   "listed": "2026-07-24",
+   "price": "402\u2013424",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "SBI Funds Management Limited",
+   "board": "Mainboard",
+   "open": "2026-07-14",
+   "close": "2026-07-16",
+   "listed": "2026-07-21",
+   "price": "545\u2013574",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Alpine Texworld Limited",
+   "board": "Mainboard",
+   "open": "2026-07-14",
+   "close": "2026-07-16",
+   "listed": "2026-07-21",
+   "price": "100\u2013105",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Laser Power & Infra Limited",
+   "board": "Mainboard",
+   "open": "2026-07-09",
+   "close": "2026-07-13",
+   "listed": "2026-07-16",
+   "price": "203\u2013214",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Happy Steels Limited",
+   "board": "SME",
+   "open": "2026-07-09",
+   "close": "2026-07-13",
+   "listed": "2026-07-16",
+   "price": "62\u201366",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Kusumgar Limited",
+   "board": "Mainboard",
+   "open": "2026-07-08",
+   "close": "2026-07-10",
+   "listed": "2026-07-15",
+   "price": "398\u2013419",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "IC Electricals Company Limited",
+   "board": "SME",
+   "open": "2026-07-03",
+   "close": "2026-07-07",
+   "listed": "2026-07-10",
+   "price": "94\u201399",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Knack Packaging Limited",
+   "board": "Mainboard",
+   "open": "2026-07-01",
+   "close": "2026-07-03",
+   "listed": "2026-07-08",
+   "price": "161\u2013170",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Vinit Mobile Limited",
+   "board": "SME",
+   "open": "2026-06-30",
+   "close": "2026-07-02",
+   "listed": "2026-07-07",
+   "price": "150\u2013158",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Teja Engineering Industries Limited",
+   "board": "SME",
+   "open": "2026-06-30",
+   "close": "2026-07-02",
+   "listed": "2026-07-07",
+   "price": "220",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Aastha Spintex Limited",
+   "board": "Mainboard",
+   "open": "2026-06-29",
+   "close": "2026-07-01",
+   "listed": "2026-07-06",
+   "price": "125\u2013136",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "IC Electricals Company Limited-Issue postponed",
+   "board": "SME",
+   "open": "2026-06-25",
+   "close": "2026-06-30",
+   "listed": null,
+   "price": "94\u201399",
+   "exchange": "NSE",
+   "status": "closed"
+  },
+  {
+   "name": "CSM Technologies Limited",
+   "board": "Mainboard",
+   "open": "2026-06-24",
+   "close": "2026-06-29",
+   "listed": "2026-07-02",
+   "price": "107\u2013113",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Sri Priyanka Geo Commex Limited-Issue Withdrawn",
+   "board": "SME",
+   "open": "2026-06-24",
+   "close": "2026-06-29",
+   "listed": null,
+   "price": "207\u2013212",
+   "exchange": "NSE",
+   "status": "closed"
+  },
+  {
+   "name": "Waterways Leisure Tourism Limited",
+   "board": "Mainboard",
+   "open": "2026-06-23",
+   "close": "2026-06-25",
+   "listed": "2026-07-01",
+   "price": "769\u2013808",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Advit Jewels Limited",
+   "board": "Mainboard",
+   "open": "2026-06-23",
+   "close": "2026-06-25",
+   "listed": "2026-07-01",
+   "price": "130\u2013138",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Shreedhar Spinners Limited",
+   "board": "SME",
+   "open": "2026-06-23",
+   "close": "2026-06-25",
+   "listed": "2026-07-01",
+   "price": "51\u201353",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Turtlemint Fintech Solutions Limited",
+   "board": "Mainboard",
+   "open": "2026-06-19",
+   "close": "2026-06-23",
+   "listed": "2026-06-29",
+   "price": "144\u2013152",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Avience Biomedicals Limited",
+   "board": "SME",
+   "open": "2026-06-18",
+   "close": "2026-06-22",
+   "listed": "2026-06-25",
+   "price": "196\u2013208",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Clay Craft India Limited",
+   "board": "SME",
+   "open": "2026-06-17",
+   "close": "2026-06-19",
+   "listed": "2026-06-24",
+   "price": "193\u2013203",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Utkal Speciality Industries India Limited",
+   "board": "SME",
+   "open": "2026-06-10",
+   "close": "2026-06-12",
+   "listed": "2026-06-17",
+   "price": "62\u201366",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Hexagon Nutrition Limited",
+   "board": "Mainboard",
+   "open": "2026-06-05",
+   "close": "2026-06-09",
+   "listed": "2026-06-12",
+   "price": "42\u201345",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "GenXAI Analytics Limited",
+   "board": "SME",
+   "open": "2026-06-05",
+   "close": "2026-06-09",
+   "listed": "2026-06-12",
+   "price": "110\u2013116",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "CMR Green Technologies Limited",
+   "board": "Mainboard",
+   "open": "2026-06-03",
+   "close": "2026-06-05",
+   "listed": "2026-06-10",
+   "price": "182\u2013192",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Bio Medica Laboratories Limited",
+   "board": "SME",
+   "open": "2026-05-21",
+   "close": "2026-05-25",
+   "listed": "2026-05-29",
+   "price": "132\u2013139",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Q-Line Biotech Limited",
+   "board": "SME",
+   "open": "2026-05-21",
+   "close": "2026-05-25",
+   "listed": "2026-05-29",
+   "price": "326\u2013343",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Teamtech Formwork Solutions Limited",
+   "board": "SME",
+   "open": "2026-05-19",
+   "close": "2026-05-21",
+   "listed": "2026-05-26",
+   "price": "61\u201363",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "NFP Sampoorna Foods Limited",
+   "board": "SME",
+   "open": "2026-05-18",
+   "close": "2026-05-20",
+   "listed": "2026-05-25",
+   "price": "52\u201355",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "RFBL Flexi Pack Limited",
+   "board": "SME",
+   "open": "2026-05-12",
+   "close": "2026-05-14",
+   "listed": "2026-05-19",
+   "price": "47\u201350",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Simca Advertising Limited",
+   "board": "SME",
+   "open": "2026-05-08",
+   "close": "2026-05-12",
+   "listed": "2026-05-15",
+   "price": "174\u2013183",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Bagmane Prime Office REIT",
+   "board": "REIT",
+   "open": "2026-05-05",
+   "close": "2026-05-07",
+   "listed": "2026-05-14",
+   "price": "95\u2013100",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Value 360 Communications Limited",
+   "board": "SME",
+   "open": "2026-05-04",
+   "close": "2026-05-06",
+   "listed": "2026-05-11",
+   "price": "95\u201398",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Onemi Technology Solutions Limited",
+   "board": "Mainboard",
+   "open": "2026-04-30",
+   "close": "2026-05-05",
+   "listed": "2026-05-08",
+   "price": "162\u2013171",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Amba Auto Sales and Services Limited",
+   "board": "SME",
+   "open": "2026-04-27",
+   "close": "2026-04-29",
+   "listed": "2026-05-05",
+   "price": "130\u2013135",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Adisoft Technologies Limited",
+   "board": "SME",
+   "open": "2026-04-23",
+   "close": "2026-04-27",
+   "listed": "2026-04-30",
+   "price": "163\u2013172",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Citius Transnet Investment Trust",
+   "board": "INVIT",
+   "open": "2026-04-17",
+   "close": "2026-04-21",
+   "listed": "2026-04-29",
+   "price": "99\u2013100",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Om Power Transmission Limited",
+   "board": "Mainboard",
+   "open": "2026-04-09",
+   "close": "2026-04-13",
+   "listed": "2026-04-17",
+   "price": "166\u2013175",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Vivid Electromech Limited",
+   "board": "SME",
+   "open": "2026-03-25",
+   "close": "2026-03-30",
+   "listed": "2026-04-07",
+   "price": "528\u2013555",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Sai Parenteral's Limited",
+   "board": "Mainboard",
+   "open": "2026-03-24",
+   "close": "2026-03-27",
+   "listed": "2026-04-02",
+   "price": "372\u2013392",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Amir Chand Jagdish Kumar (Exports) Limited",
+   "board": "Mainboard",
+   "open": "2026-03-24",
+   "close": "2026-03-27",
+   "listed": "2026-04-02",
+   "price": "201\u2013212",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Powerica Limited",
+   "board": "Mainboard",
+   "open": "2026-03-24",
+   "close": "2026-03-27",
+   "listed": "2026-04-02",
+   "price": "375\u2013395",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Central Mine Planning & Design Institute Limited",
+   "board": "Mainboard",
+   "open": "2026-03-20",
+   "close": "2026-03-24",
+   "listed": "2026-03-30",
+   "price": "163\u2013172",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "GSP Crop Science Limited",
+   "board": "Mainboard",
+   "open": "2026-03-16",
+   "close": "2026-03-18",
+   "listed": "2026-03-24",
+   "price": "304\u2013320",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Rajputana Stainless Limited-Special Withdrawal Option",
+   "board": "Mainboard",
+   "open": "2026-03-12",
+   "close": "2026-03-16",
+   "listed": null,
+   "price": "116\u2013122",
+   "exchange": "NSE",
+   "status": "closed"
+  },
+  {
+   "name": "Raajmarg Infra Investment Trust",
+   "board": "INVIT",
+   "open": "2026-03-11",
+   "close": "2026-03-13",
+   "listed": "2026-03-24",
+   "price": "99\u2013100",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Apsis Aerocom Limited",
+   "board": "SME",
+   "open": "2026-03-11",
+   "close": "2026-03-13",
+   "listed": "2026-03-18",
+   "price": "104\u2013110",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Innovision Limited",
+   "board": "Mainboard",
+   "open": "2026-03-10",
+   "close": "2026-03-17",
+   "listed": "2026-03-23",
+   "price": "494\u2013519",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Rajputana Stainless Limited",
+   "board": "Mainboard",
+   "open": "2026-03-09",
+   "close": "2026-03-11",
+   "listed": "2026-03-19",
+   "price": "116\u2013122",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Srinibas Pradhan Constructions Limited",
+   "board": "SME",
+   "open": "2026-03-06",
+   "close": "2026-03-10",
+   "listed": "2026-03-13",
+   "price": "91\u201398",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Sedemac Mechatronics Limited",
+   "board": "Mainboard",
+   "open": "2026-03-04",
+   "close": "2026-03-06",
+   "listed": "2026-03-11",
+   "price": "1287\u20131352",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Acetech E-Commerce Limited",
+   "board": "SME",
+   "open": "2026-02-27",
+   "close": "2026-03-04",
+   "listed": "2026-03-09",
+   "price": "106\u2013112",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Striders Impex Limited",
+   "board": "SME",
+   "open": "2026-02-26",
+   "close": "2026-03-02",
+   "listed": "2026-03-06",
+   "price": "71\u201372",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Nashik Municipal Corporation",
+   "board": "DEBT",
+   "open": "2026-02-25",
+   "close": "2026-03-02",
+   "listed": "2026-03-06",
+   "price": "1000",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Omnitech Engineering Limited",
+   "board": "Mainboard",
+   "open": "2026-02-25",
+   "close": "2026-02-27",
+   "listed": "2026-03-05",
+   "price": "216\u2013227",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Yaap Digital Limited",
+   "board": "SME",
+   "open": "2026-02-25",
+   "close": "2026-02-27",
+   "listed": "2026-03-05",
+   "price": "138\u2013145",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "PNGS Reva Diamond Jewellery Limited",
+   "board": "Mainboard",
+   "open": "2026-02-24",
+   "close": "2026-02-26",
+   "listed": "2026-03-04",
+   "price": "367\u2013386",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Shree Ram Twistex Limited",
+   "board": "Mainboard",
+   "open": "2026-02-23",
+   "close": "2026-02-25",
+   "listed": "2026-03-02",
+   "price": "95\u2013104",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Clean Max Enviro Energy Solutions Limited",
+   "board": "Mainboard",
+   "open": "2026-02-23",
+   "close": "2026-02-25",
+   "listed": "2026-03-02",
+   "price": "1000\u20131053",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Mobilise App Lab Limited",
+   "board": "SME",
+   "open": "2026-02-23",
+   "close": "2026-02-25",
+   "listed": "2026-03-02",
+   "price": "75\u201380",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Gaudium IVF and Women Health Limited",
+   "board": "Mainboard",
+   "open": "2026-02-20",
+   "close": "2026-02-24",
+   "listed": "2026-02-27",
+   "price": "75\u201379",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Manilam Industries India Limited",
+   "board": "SME",
+   "open": "2026-02-20",
+   "close": "2026-02-24",
+   "listed": "2026-02-27",
+   "price": "65\u201369",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "IIFL Finance Limited",
+   "board": "DEBT",
+   "open": "2026-02-17",
+   "close": "2026-03-04",
+   "listed": "2026-12-24",
+   "price": "1000",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Marushika Technology Limited",
+   "board": "SME",
+   "open": "2026-02-12",
+   "close": "2026-02-16",
+   "listed": "2026-02-19",
+   "price": "111\u2013117",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Aye Finance Limited",
+   "board": "Mainboard",
+   "open": "2026-02-09",
+   "close": "2026-02-11",
+   "listed": "2026-02-16",
+   "price": "122\u2013129",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Fractal Analytics Limited",
+   "board": "Mainboard",
+   "open": "2026-02-09",
+   "close": "2026-02-11",
+   "listed": "2026-02-16",
+   "price": "857\u2013900",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Biopol Chemicals Limited",
+   "board": "SME",
+   "open": "2026-02-06",
+   "close": "2026-02-10",
+   "listed": "2026-02-13",
+   "price": "102\u2013108",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Grover Jewells Limited",
+   "board": "SME",
+   "open": "2026-02-04",
+   "close": "2026-02-06",
+   "listed": "2026-02-11",
+   "price": "83\u201388",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "NFP Sampoorna Foods Limited-Issue Withdrawn",
+   "board": "SME",
+   "open": "2026-02-04",
+   "close": "2026-02-06",
+   "listed": null,
+   "price": "52\u201355",
+   "exchange": "NSE",
+   "status": "closed"
+  },
+  {
+   "name": "Brandman Retail Limited",
+   "board": "SME",
+   "open": "2026-02-04",
+   "close": "2026-02-06",
+   "listed": "2026-02-11",
+   "price": "167\u2013176",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "C K K Retail Mart Limited",
+   "board": "SME",
+   "open": "2026-01-30",
+   "close": "2026-02-03",
+   "listed": "2026-02-06",
+   "price": "155\u2013163",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "KRM Ayurveda Limited",
+   "board": "SME",
+   "open": "2026-01-21",
+   "close": "2026-01-23",
+   "listed": "2026-01-29",
+   "price": "128\u2013135",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Shadowfax Technologies Limited",
+   "board": "Mainboard",
+   "open": "2026-01-20",
+   "close": "2026-01-22",
+   "listed": "2026-01-28",
+   "price": "118\u2013124",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Power Finance Corporation Limited (Zero Coupon NCD)",
+   "board": "DEBT",
+   "open": "2026-01-16",
+   "close": "2026-01-30",
+   "listed": null,
+   "price": "100000",
+   "exchange": "NSE",
+   "status": "closed"
+  },
+  {
+   "name": "Power Finance Corporation Limited",
+   "board": "DEBT",
+   "open": "2026-01-16",
+   "close": "2026-01-30",
+   "listed": "2026-12-30",
+   "price": "1000",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Armour Security (India). Ltd",
+   "board": "SME",
+   "open": "2026-01-14",
+   "close": "2026-01-19",
+   "listed": "2026-01-22",
+   "price": "55\u201357",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Amagi Media Labs Limited",
+   "board": "Mainboard",
+   "open": "2026-01-13",
+   "close": "2026-01-16",
+   "listed": "2026-01-21",
+   "price": "343\u2013361",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Avana Electrosystems Limited",
+   "board": "SME",
+   "open": "2026-01-12",
+   "close": "2026-01-14",
+   "listed": "2026-01-20",
+   "price": "56\u201359",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Bharat Coking Coal Limited",
+   "board": "Mainboard",
+   "open": "2026-01-09",
+   "close": "2026-01-13",
+   "listed": "2026-01-19",
+   "price": "21\u201323",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Victory Electric Vehicles International Limited",
+   "board": "SME",
+   "open": "2026-01-07",
+   "close": "2026-01-09",
+   "listed": "2026-01-14",
+   "price": "41",
+   "exchange": "NSE",
+   "status": "listed"
+  },
+  {
+   "name": "Adani Enterprises Limited",
+   "board": "DEBT",
+   "open": "2026-01-06",
+   "close": "2026-01-08",
+   "listed": "2026-12-16",
+   "price": "1000",
+   "exchange": "NSE",
+   "status": "listed"
+  }
+ ]
+}
